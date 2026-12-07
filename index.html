@@ -304,7 +304,7 @@ dialog{overflow-y:auto}
   </div>
 </div>
 
-<dialog id="intro" open="">
+<dialog id="intro">
   <form class="dlg" id="introForm">
     <h2 id="introTitle" tabindex="-1" autofocus="">L 的房间</h2>
     <div>
@@ -1383,7 +1383,7 @@ var hiddenAt = 0, waitingSense = null;
 function onReturn(min){
   if(!canSpeakFirst()){ waitingSense = min; return; }   // 等画面揭开、弹窗关掉以后再说
   waitingSense = null;
-  // if(min >= GAP_MIN) greetBack(min); else awayTalk(min);
+//   if(min >= GAP_MIN) greetBack(min); else awayTalk(min);
 }
 document.addEventListener("visibilitychange", function(){
   if(document.hidden){ hiddenAt = Date.now(); lsSet("seen", Date.now()); return; }
